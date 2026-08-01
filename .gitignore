@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pytest_cache/
+*.mypy_cache/
+*.cache/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+backend/.venv/
+frontend/.venv/
+ENV/
+env/
+
+# Database files
+*.db
+library.db
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Node
+frontend/node_modules/
+frontend/.next/
+
+# Env files
+.env
+.env.*
+
+# Docker
+docker-compose.override.yml
+# Logs
+*.log
